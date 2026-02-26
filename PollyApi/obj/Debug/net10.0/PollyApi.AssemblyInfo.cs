@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PollyApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bee24523627ca5d01e25c25ee2d230ab5e45432c")]
 [assembly: System.Reflection.AssemblyProductAttribute("PollyApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PollyApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -15,3 +15,4 @@
 /home/jacob/Repos/PollyConcept/PollyRequest/bin/Debug/net10.0/Newtonsoft.Json.dll
 /home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyRequest.csproj.AssemblyReference.cache
 /home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyReq.29ADF460.Up2Date
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyRequest.sourcelink.json

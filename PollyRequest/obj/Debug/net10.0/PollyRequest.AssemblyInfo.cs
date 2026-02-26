@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PollyRequest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bee24523627ca5d01e25c25ee2d230ab5e45432c")]
 [assembly: System.Reflection.AssemblyProductAttribute("PollyRequest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PollyRequest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

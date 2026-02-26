@@ -1,6 +1,8 @@
 ﻿
 using Newtonsoft.Json;
+using PollyRequest;
 using System.Net;
+
 
 using (HttpClient client = new HttpClient())
 {
@@ -24,4 +26,6 @@ using (HttpClient client = new HttpClient())
         Thread.Sleep(50);
         Console.ForegroundColor = ConsoleColor.White;
     }
+    
 }
+

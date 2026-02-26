@@ -43,3 +43,4 @@
 /home/jacob/Repos/PollyConcept/PollyApi/bin/Debug/net10.0/Polly.Core.dll
 /home/jacob/Repos/PollyConcept/PollyApi/bin/Debug/net10.0/Polly.Extensions.dll
 /home/jacob/Repos/PollyConcept/PollyApi/bin/Debug/net10.0/Polly.RateLimiting.dll
+/home/jacob/Repos/PollyConcept/PollyApi/obj/Debug/net10.0/PollyApi.sourcelink.json
