@@ -1,0 +1,17 @@
+/home/jacob/Repos/PollyConcept/PollyRequest/bin/Debug/net10.0/PollyRequest
+/home/jacob/Repos/PollyConcept/PollyRequest/bin/Debug/net10.0/PollyRequest.deps.json
+/home/jacob/Repos/PollyConcept/PollyRequest/bin/Debug/net10.0/PollyRequest.runtimeconfig.json
+/home/jacob/Repos/PollyConcept/PollyRequest/bin/Debug/net10.0/PollyRequest.dll
+/home/jacob/Repos/PollyConcept/PollyRequest/bin/Debug/net10.0/PollyRequest.pdb
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyRequest.GeneratedMSBuildEditorConfig.editorconfig
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyRequest.AssemblyInfoInputs.cache
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyRequest.AssemblyInfo.cs
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyRequest.csproj.CoreCompileInputs.cache
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyRequest.dll
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/refint/PollyRequest.dll
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyRequest.pdb
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyRequest.genruntimeconfig.cache
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/ref/PollyRequest.dll
+/home/jacob/Repos/PollyConcept/PollyRequest/bin/Debug/net10.0/Newtonsoft.Json.dll
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyRequest.csproj.AssemblyReference.cache
+/home/jacob/Repos/PollyConcept/PollyRequest/obj/Debug/net10.0/PollyReq.29ADF460.Up2Date

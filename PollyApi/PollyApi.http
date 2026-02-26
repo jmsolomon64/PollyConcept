@@ -1,0 +1,6 @@
+@PollyApi_HostAddress = http://localhost:5062
+
+GET {{PollyApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
